@@ -1,0 +1,65 @@
+#: locale=en
+
+## Media
+
+### Title
+panorama_9B22D547_8C5B_207D_41CF_DF2A5287FDF7.label = Building 1
+panorama_9BA69CFA_8C5B_E017_41DA_1543D5F6F324.label = Building 2
+panorama_9AF213BB_8C5B_6015_41CB_8AB0FA1341F8.label = Building 3
+panorama_9ADC8EAE_8C59_200F_41E1_0FCC7F3F8E32.label = Building 4
+panorama_9AD88517_8C59_601D_41D8_C12A80718DCA.label = Building 5
+panorama_9AF748AD_8C5F_200D_41DB_8857C0663BB2.label = Building 6
+panorama_9BE04E27_8B33_FF1B_41CA_AC108A296215.label = P1 First Floor
+panorama_9BE014F5_8B33_CCFF_41C7_D0547A4B40C0.label = P1 Ground Floor
+panorama_9A9DFE24_8B54_FF1E_41E1_56EC03B17432.label = P10  First Floor
+panorama_9A9D34E3_8B54_C31A_41D0_E2E34910C0DA.label = P10  Ground Floor
+panorama_9A9DC0C2_8B54_C31A_41C9_A9AD8EEC7AD4.label = P11 First Floor
+panorama_9A9D3752_8B54_CD35_41A9_CE3507D66A83.label = P11 Ground Floor
+panorama_9BE0C37C_8B34_45ED_41CE_F111DFD2CF2A.label = P2 First Floor
+panorama_9BE03021_8B34_4316_41D5_337266E43C97.label = P3  First Floor
+panorama_98F0EB6B_8B34_C5EA_41C1_1B655626063B.label = P4 Swimming Pool
+panorama_9A6A7F83_8B34_DD1B_41C8_052BAFF23123.label = P5  First Floor
+panorama_9A69159D_8B34_CD2F_41D0_6FD162F531F3.label = P5 Ground Floor
+panorama_9A698CE9_8B34_4316_41DC_07DE28B73BAD.label = P6 First Floor
+panorama_9A69C2CD_8B34_472F_41D1_5B73F859384D.label = P6 Ground floor
+panorama_9A9C7F42_8B54_5D1A_41E1_5DB974EEFBA4.label = P7 First Floor
+panorama_989565D5_8B54_4D3F_41B0_26EB26E2EE1A.label = P7 Ground Floor
+panorama_9A6972CD_8B34_472E_41C9_BAB16F98787F.label = P8 First Floor
+panorama_9A69B948_8B34_4515_41E1_4491D6EC2A10.label = P8 Ground Floor
+panorama_9A9DE235_8B54_C77F_41DE_BBD9A478912A.label = P9  Ground Floor
+panorama_9A9DDB83_8B54_C51B_41D6_1A7ADD806FDF.label = P9 First Floor
+
+## Skin
+
+### Dropdown
+DropDown_9B9A0186_8C39_60FE_41C3_2C706F1E00C2_mobile.prompt = Building 1
+DropDown_9B9A0186_8C39_60FE_41C3_2C706F1E00C2.prompt = Building 1
+DropDown_94984A25_8C3B_6032_41DB_2E69E42AC6CF_mobile.prompt = Building 2
+DropDown_94984A25_8C3B_6032_41DB_2E69E42AC6CF.prompt = Building 2
+DropDown_9481A880_8C3B_60F3_4197_29E61F9757C0.prompt = Building 3
+DropDown_9481A880_8C3B_60F3_4197_29E61F9757C0_mobile.prompt = Building 3
+DropDown_9489272C_8C3B_6033_41D4_A69DE6C8EF4B_mobile.prompt = Building 4
+DropDown_9489272C_8C3B_6033_41D4_A69DE6C8EF4B.prompt = Building 4
+DropDown_94F3F5E1_8C3B_6032_4180_96A0B525D11C.prompt = Building 5
+DropDown_94F3F5E1_8C3B_6032_4180_96A0B525D11C_mobile.prompt = Building 5
+DropDown_94FAA459_8C3B_6015_41C5_FB2C8325BAF6_mobile.prompt = Building 6
+DropDown_94FAA459_8C3B_6015_41C5_FB2C8325BAF6.prompt = Building 6
+DropDown_92315424_8CD7_2032_41B0_961A048D9C86.prompt = Swimming Pool
+DropDown_92315424_8CD7_2032_41B0_961A048D9C86_mobile.prompt = Swimming Pool
+
+### Tooltip
+DropDown_94FAA459_8C3B_6015_41C5_FB2C8325BAF6_mobile.toolTip =  \
+
+DropDown_92315424_8CD7_2032_41B0_961A048D9C86.toolTip =  \
+
+DropDown_94FAA459_8C3B_6015_41C5_FB2C8325BAF6.toolTip =  \
+
+DropDown_92315424_8CD7_2032_41B0_961A048D9C86_mobile.toolTip =  \
+
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Untitled 19
